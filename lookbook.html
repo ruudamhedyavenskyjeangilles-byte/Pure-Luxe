@@ -58,60 +58,69 @@
     <section class="section">
       <div class="container">
         <h2 class="visually-hidden">Galerie de looks</h2>
-        <div class="row g-3">
+        
+        <div class="filter-bar" role="group" aria-label="Filtrer les looks par catégorie">
+          <button type="button" class="filter-btn active" data-filtre="tous" aria-pressed="true">Tous</button>
+          <button type="button" class="filter-btn" data-filtre="femme" aria-pressed="false">Femme</button>
+          <button type="button" class="filter-btn" data-filtre="homme" aria-pressed="false">Homme</button>
+          <button type="button" class="filter-btn" data-filtre="enfants" aria-pressed="false">Enfants</button>
+          <button type="button" class="filter-btn" data-filtre="accessoires" aria-pressed="false">Accessoires</button>
+          <button type="button" class="filter-btn" data-filtre="perruques" aria-pressed="false">Perruques</button>
+        </div>
 
-          <div class="col-12 col-md-6 col-lg-8">
-            <figure class="look">
-              <img src="images/lookbook/look-01.jpg" alt="Femme en robe lavande lors d'une soirée">
+        <div class="row g-3" id="galerie">
+          <div class="col-12 col-md-6 col-lg-8" data-categorie="femme">
+            <figure class="look"></figure>
+              <img src="images/lookbook/look-01.jpg" alt="Femme en robe noir lors d'une soirée">
               <figcaption><span class="look-tag">Femme</span>Soirée en noir</figcaption>
             </figure>
           </div>
-          <div class="col-12 col-md-6 col-lg-4">
+          <div class="col-12 col-md-6 col-lg-4" data-categorie="enfants">
             <figure class="look">
               <img src="images/lookbook/look-02.jpg" alt="Deux enfants en tenues assorties">
               <figcaption><span class="look-tag">Enfants</span>Duo assorti</figcaption>
             </figure>
           </div>
 
-          <div class="col-12 col-md-6 col-lg-4">
+          <div class="col-12 col-md-6 col-lg-4" data-categorie="homme">
             <figure class="look">
               <img src="images/lookbook/look-03.jpg" alt="Homme en costume sombre">
               <figcaption><span class="look-tag">Homme</span>Costume signature</figcaption>
             </figure>
           </div>
-          <div class="col-12 col-md-6 col-lg-4">
+          <div class="col-12 col-md-6 col-lg-4" data-categorie="accessoires">
             <figure class="look">
               <img src="images/lookbook/look-04.jpg" alt="Sac à main Gucci">
               <figcaption><span class="look-tag">Accessoires</span>Sac Chanel noir et beige avec détails dorée </figcaption>
             </figure>
           </div>
-          <div class="col-12 col-md-6 col-lg-4">
+          <div class="col-12 col-md-6 col-lg-4" data-categorie="perruques">
             <figure class="look">
               <img src="images/lookbook/look-05.jpg" alt="Femme avec une perruque aux boucles naturelles">
               <figcaption><span class="look-tag">Perruques</span>Boucles naturelles</figcaption>
             </figure>
           </div>
 
-          <div class="col-12 col-md-6 col-lg-4">
+          <div class="col-12 col-md-6 col-lg-4" data-categorie="femme">
             <figure class="look">
               <img src="images/lookbook/look-06.jpg" alt="Femme en tailleur élégant">
               <figcaption><span class="look-tag">Femme</span>Tailleur élégant</figcaption>
             </figure>
           </div>
-          <div class="col-12 col-md-6 col-lg-8">
+          <div class="col-12 col-md-6 col-lg-8" data-categorie="femme homme enfants">
             <figure class="look">
               <img src="images/lookbook/look-07.jpg" alt="Famille réunie en tenues dans des tons violets">
               <figcaption><span class="look-tag">Famille</span>Une famille en harmonie</figcaption>
             </figure>
           </div>
 
-          <div class="col-12 col-md-6">
+          <div class="col-12 col-md-6" data-categorie="homme">
             <figure class="look">
               <img src="images/lookbook/look-08.jpg" alt="Homme en tenue chic décontractée">
               <figcaption><span class="look-tag">Homme</span>Chic décontracté</figcaption>
             </figure>
           </div>
-          <div class="col-12 col-md-6">
+          <div class="col-12 col-md-6" data-categorie="accessoires">
             <figure class="look">
               <img src="images/lookbook/look-09.jpg" alt="Bijoux et accessoires dorés">
               <figcaption><span class="look-tag">Accessoires</span>Détails dorés</figcaption>
@@ -183,6 +192,12 @@
     </div>
   </footer>
 
+    <button type="button" id="btnHaut" class="back-to-top" aria-label="Retour en haut de la page">
+    <i class="bi bi-arrow-up" aria-hidden="true"></i>
+  </button>
+
   <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+  <script src="js/retour-haut.js"></script>
+  <script src="js/lookbook.js"></script>
 </body>
 </html>

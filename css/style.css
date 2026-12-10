@@ -527,3 +527,86 @@ button:focus-visible {
   text-transform: none;
   color: var(--muted);
 }
+/* ---------- Filtre du lookbook ---------- */
+.filter-bar {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 0.6rem;
+  margin-bottom: 2rem;
+}
+.filter-btn {
+  background-color: transparent;
+  border: 1px solid #cfc6e4;
+  color: var(--plum);
+  padding: 0.55rem 1.3rem;
+  font-size: 0.78rem;
+  font-weight: 600;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  cursor: pointer;
+  transition: background-color 0.2s ease, color 0.2s ease, border-color 0.2s ease;
+}
+.filter-btn:hover { border-color: var(--violet); color: var(--violet); }
+.filter-btn.active {
+  background-color: var(--violet);
+  border-color: var(--violet);
+  color: #fff;
+}
+
+/* ---------- Bouton retour en haut ---------- */
+.back-to-top {
+  position: fixed;
+  right: 1.25rem;
+  bottom: 1.25rem;
+  z-index: 1030;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 46px;
+  height: 46px;
+  border: 1px solid var(--gold);
+  border-radius: 50%;
+  background-color: var(--plum);
+  color: var(--gold-light);
+  font-size: 1.2rem;
+  cursor: pointer;
+  opacity: 0;
+  visibility: hidden;
+  transform: translateY(10px);
+  transition: opacity 0.3s ease, visibility 0.3s ease, transform 0.3s ease;
+}
+.back-to-top.visible { opacity: 1; visibility: visible; transform: none; }
+.back-to-top:hover { background-color: var(--violet); }
+
+/* ---------- Convertisseur de prix ---------- */
+.converter-card {
+  background-color: #fff;
+  border: 1px solid var(--lavender);
+  border-top: 3px solid var(--gold);
+  padding: 2rem;
+}
+.converter-card .form-control,
+.converter-card .form-select {
+  border-radius: 0;
+  border-color: #cfc6e4;
+  padding: 0.75rem 1rem;
+}
+.converter-card .form-control:focus,
+.converter-card .form-select:focus {
+  border-color: var(--violet);
+  box-shadow: 0 0 0 0.2rem rgba(91, 63, 160, 0.2);
+}
+.converter-result {
+  min-height: 2rem;
+  margin: 1.5rem 0 0.25rem;
+  font-family: var(--font-title);
+  font-size: 1.5rem;
+  color: var(--plum);
+}
+.converter-note { margin: 0; font-size: 0.82rem; color: var(--muted); }
+
+@media (prefers-reduced-motion: reduce) {
+  .filter-btn,
+  .back-to-top { transition: none; }
+}
