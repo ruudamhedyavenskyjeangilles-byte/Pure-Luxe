@@ -610,3 +610,5 @@ button:focus-visible {
   .filter-btn,
   .back-to-top { transition: none; }
 }
+/* ---------- Sécurité : aucune image ne dépasse son conteneur ---------- */
+img { max-width: 100%; height: auto; }
